@@ -133,5 +133,5 @@ for dil, m in M.items():
             ad = f"{u[dil][1]}: {m['g' if tur == 'gizlilik' else 'd']}"
             sayfa(adres(u, dil, tur), dil, ad, md((kok / f"metin/{u['ad']}-{tur}-{dil}.md").read_text(encoding="utf-8")), adres(u, oteki, tur), ad)
 t = M["tr"]
-sayfa("404.html", "tr", "zuritt_STUDIO", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/tostos-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/tostos-studio/")
+sayfa("404.html", "tr", "zuritt_STUDIO", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/zuritt-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/zuritt-studio/")
 print("kuruldu")
