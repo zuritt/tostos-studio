@@ -46,8 +46,8 @@ SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="deste
 
 M = {
  "tr": dict(ev="", oteki="en/", dil="English",
-  tanim="iPhone ve Apple Watch için küçük ve sakin uygulamalar.", h1="Küçük ve sakin uygulamalar",
-  biz=["samimipatates_STUDIO, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
+  tanim="iPhone ve Apple Watch için yalın ve zarif uygulamalar.", h1="Yalın ve zarif uygulamalar",
+  biz=["samimipatates_STUDIO, iPhone ve Apple Watch için yalın ve zarif uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
   uy="Uygulamalar",
   durum="iPhone için hazırlanıyor.",
