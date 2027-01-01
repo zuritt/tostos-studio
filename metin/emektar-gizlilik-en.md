@@ -36,6 +36,6 @@ When you delete a page or a notebook, it is removed from the phone with its phot
 
 If this text changes, the new one will be here and in the release notes.
 
-Developer: Tostos Studio, Türkiye. Contact: tostos.studio@gmail.com
+Developer: zuritt_studio, Türkiye. Contact: tostos.studio@gmail.com
 
 Last updated: 1 January 2027.

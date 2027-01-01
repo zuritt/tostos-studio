@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tostos Studio sitesini kurar. Gizlilik ve destek sayfaları metin/ klasöründeki yazılardan gelir.
+"""zuritt_studio sitesini kurar. Gizlilik ve destek sayfaları metin/ klasöründeki yazılardan gelir.
 Bir yazıyı değiştirince çalıştır: python3 kur.py"""
 import html, pathlib, re
 
@@ -50,18 +50,18 @@ SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="deste
 M = {
  "tr": dict(ev="", oteki="en/", dil="English",
   tanim="iPhone ve Apple Watch için küçük ve sakin uygulamalar.", h1="Küçük ve sakin uygulamalar",
-  biz=["Tostos Studio, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
+  biz=["zuritt_studio, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
-  kim="Tostos kim?", kimm="Stüdyoya adını veren Ankara kedimiz. Doğum günü 1 Ekim. Uzmanlık alanı miskinlik.", uy="Uygulamalar",
+  kim="Tostos kim?", kimm="Stüdyomuzun Ankara kedisi. Doğum günü 1 Ekim. Uzmanlık alanı miskinlik.", uy="Uygulamalar",
   durum="iPhone için hazırlanıyor.",
   ilke="İlkelerimiz", ilkeler=[("Veri toplamıyoruz.","Hesap, takip ve analiz yok."),("Suçlamıyoruz.","Yapılmayan gün de olur."),("Yazdığın senindir.","Kayıtların kilitlenmez, istediğin an dışarı alırsın."),("Abonelik yok.","Ücretli uygulamalarda tek seferlik ödeme."),("İki dil ve gece modu.","Her uygulama bunlarla başlar.")],
   yaz="Bize yaz", g="Gizlilik", d="Destek", alt1="Tostos", alt2="Uyuyan Tostos", ana="Ana sayfa", yok="Bu sayfa burada değil",
   dip="Bu sitede çerez, form ve ziyaretçi ölçümü yoktur. Site GitHub Pages'te durur; GitHub güvenlik için ziyaretçilerin IP adreslerini kaydedebilir."),
  "en": dict(ev="en/", oteki="", dil="Türkçe",
   tanim="Small, calm apps for iPhone and Apple Watch.", h1="Small, calm apps",
-  biz=["Tostos Studio is an independent studio making small, calm apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
+  biz=["zuritt_studio is an independent studio making small, calm apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
        "They all want the same thing: for the moments away from the phone to matter more than the minutes spent on it."],
-  kim="Who is Tostos?", kimm="Our Angora cat, who gave the studio its name. His birthday is 1 October. His field of expertise is lounging.", uy="Apps",
+  kim="Who is Tostos?", kimm="The studio’s Angora cat. His birthday is 1 October. His field of expertise is lounging.", uy="Apps",
   durum="Coming to iPhone.",
   ilke="What we stand by", ilkeler=[("We collect no data.","No accounts, tracking or analytics."),("We don’t do guilt.","Some days just don’t happen."),("What you write is yours.","Your records are never locked, and you can export them any time."),("No subscriptions.","Paid apps are a single payment."),("Two languages and a dark mode.","Every app starts with them.")],
   yaz="Write to us", g="Privacy", d="Support", alt1="Tostos", alt2="Tostos asleep", ana="Home", yok="This page is not here",
@@ -86,14 +86,14 @@ def sayfa(yol, dil, baslik, govde, oteki, tanim, on=None):
 </head>
 <body>
 <header>
-<a href="{b(m['ev'])}"><picture><source srcset="{k}dosya/logo-koyu.png" media="(prefers-color-scheme: dark)"><img src="{k}dosya/logo-acik.png" width="792" height="264" alt="Tostos Studio"></picture></a>
+<a href="{b(m['ev'])}"><picture><source srcset="{k}dosya/logo-koyu.png" media="(prefers-color-scheme: dark)"><img src="{k}dosya/logo-acik.png" width="792" height="264" alt="zuritt_studio"></picture></a>
 <nav><a href="{b(oteki)}" lang="{'en' if dil == 'tr' else 'tr'}">{m['dil']}</a></nav>
 </header>
 <main>
 {govde}
 </main>
 <footer>
-<p>Tostos Studio · <a href="mailto:{POSTA}">{POSTA}</a></p>
+<p>zuritt_studio · <a href="mailto:{POSTA}">{POSTA}</a></p>
 <p>{m['dip']}</p>
 </footer>
 </body>
@@ -127,11 +127,11 @@ for dil, m in M.items():
 <h2>{m['yaz']}</h2>
 <p><a href="mailto:{POSTA}">{POSTA}</a></p>
 <img class="uyku" src="{k}dosya/uyuyor.png" width="220" height="220" alt="{m['alt2']}">"""
-    sayfa(m["ev"], dil, "Tostos Studio", govde, m["oteki"], m["tanim"])
+    sayfa(m["ev"], dil, "zuritt_studio", govde, m["oteki"], m["tanim"])
     for u in UYGULAMA:
         for tur in SAYFA:
             ad = f"{u[dil][1]}: {m['g' if tur == 'gizlilik' else 'd']}"
             sayfa(adres(u, dil, tur), dil, ad, md((kok / f"metin/{u['ad']}-{tur}-{dil}.md").read_text(encoding="utf-8")), adres(u, oteki, tur), ad)
 t = M["tr"]
-sayfa("404.html", "tr", "Tostos Studio", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/tostos-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/tostos-studio/")
+sayfa("404.html", "tr", "zuritt_studio", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/tostos-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/tostos-studio/")
 print("kuruldu")

@@ -42,7 +42,7 @@ If you’ve chosen in iPhone Settings to share analytics with app developers, Ap
 
 “Delete everything” in Settings erases all of it. Removing the app does the same.
 
-## Tostos Studio
+## zuritt_studio
 
 Questions? Write to us: tostos.studio@gmail.com
 

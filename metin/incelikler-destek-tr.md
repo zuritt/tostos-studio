@@ -36,7 +36,7 @@ iPhone Ayarları'nda İncelikler için bildirimlerin açık olduğuna bak. Uygul
 
 Günün jesti, 101 hazır jest, defter, hatırlatmalar, widget, saat ve kilit ücretsiz. Ücretsiz sürümde aklında üç istek ve kendi üç jestin olabilir. Sınırsızı ve PDF kitap tek seferlik ödemeyle açılır. Abonelik yok, yazdıkların hiç kilitlenmez.
 
-## Tostos Studio
+## zuritt_studio
 
 Sorun olursa bize yaz: tostos.studio@gmail.com
 

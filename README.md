@@ -1,4 +1,4 @@
-# Tostos Studio
+# zuritt_studio
 
 Uygulamalarımızın gizlilik ve destek sayfaları.
 

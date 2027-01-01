@@ -42,7 +42,7 @@ iPhone Ayarları'nda analizleri geliştiricilerle paylaşmayı açtıysan Apple 
 
 Ayarlar'daki “Her şeyi sil” kaydın tamamını siler. Uygulamayı kaldırmak da aynı işi görür.
 
-## Tostos Studio
+## zuritt_studio
 
 Sorun olursa bize yaz: tostos.studio@gmail.com
 
