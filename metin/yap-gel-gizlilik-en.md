@@ -1,4 +1,4 @@
-# I Did It! Our Family Notebook: Privacy Policy
+# Yapgel: Our Family Notebook: Privacy Policy
 
 **This app collects no data.**
 
