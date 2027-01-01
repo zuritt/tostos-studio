@@ -33,13 +33,13 @@ footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid
 POSTA = "tostos.studio@gmail.com"
 # Sıra, ana sayfadaki sıradır. Klasör adları mağazaya yazılan adreslerdir, yayından sonra değişmesin.
 UYGULAMA = [
- dict(ad="kedakika", tr=("kedakika", "Kedakika", "Tostop'a bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
+ dict(ad="kedakika", tr=("kedakika", "Kedakika", "Tostop'a bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, yapılacaklar ve notlar."),
       en=("kedakika", "Kedakika", "Give Tostop the cat a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
- dict(ad="eskidikce", tr=("eskidikce", "Eskidikçe: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
-      en=("keepworn", "Keepworn: Object Journal", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
- dict(ad="yap-gel", tr=("yap-gel", "Yap Gel: Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
+ dict(ad="eskidikce", tr=("eskidikce", "Eskidikçe: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve tamirleri yaz. Çatlakları altınla doldur, kusurun güzelliğini keşfet."),
+      en=("keepworn", "Keepworn: Object Journal", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs. Fill the cracks with gold and discover the beauty of imperfection.")),
+ dict(ad="yap-gel", tr=("yap-gel", "Yap Gel: Aile Defteri", "Diğerleri görevleri takip eder. Yap Gel, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
       en=("yapgel", "Yapgel: Our Family Notebook", "Others track chores. This one keeps a year of childhood. A spiral notebook you keep together with your child.")),
- dict(ad="sevgice", tr=("sevgice", "Sevgice: Küçük İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca bir defter."),
+ dict(ad="sevgice", tr=("sevgice", "Sevgice: Küçük İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca sevgi var."),
       en=("sevgice", "Sevgice: Small Acts of Love", "One small gesture a day for someone you love. No points, no streaks, just a diary.")),
 ]
 SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="destek", en="support")}
