@@ -40,7 +40,7 @@ UYGULAMA = [
  dict(ad="yap-gel", tr=("yap-gel", "Yap Gel: Aile Defteri", "Diğerleri görevleri takip eder. Yap Gel, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
       en=("yapgel", "Yapgel: Our Family Notebook", "Others track chores. This one keeps a year of childhood. A spiral notebook you keep together with your child.")),
  dict(ad="sevgice", tr=("sevgice", "Sevgice: Küçük İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca sevgi var."),
-      en=("sevgice", "Sevgice: Small Acts of Love", "One small gesture a day for someone you love. No points, no streaks, just a diary.")),
+      en=("sevgice", "Sevgice: Small Acts of Love", "One small gesture a day for someone you love. No points, no streaks, just love.")),
 ]
 SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="destek", en="support")}
 
