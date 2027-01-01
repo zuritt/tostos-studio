@@ -1,4 +1,4 @@
-# Emektar: Destek
+# Eskidikçe: Destek
 
 ## Altını nasıl çekerim?
 

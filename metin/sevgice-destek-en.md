@@ -1,4 +1,4 @@
-# Smallove: Support
+# Sevgice: Support
 
 ## How is the gesture of the day chosen?
 
@@ -14,7 +14,7 @@ When they say “I really miss that”, write it there. When the time you picked
 
 ## How do I add the widget?
 
-Touch and hold an empty spot on the Home Screen, tap Edit, then Add Widget, and choose Smallove. To have the gesture written there, turn it on in Settings.
+Touch and hold an empty spot on the Home Screen, tap Edit, then Add Widget, and choose Sevgice. To have the gesture written there, turn it on in Settings.
 
 ## Why does the watch show a different gesture?
 
@@ -30,13 +30,13 @@ Tap “Undo” below the card. To change it later, find the gesture in the Gestu
 
 ## I’m not getting notifications.
 
-Check that notifications are on for Smallove in iPhone Settings. If you don’t open the app for three weeks, daily reminders go quiet and start again when you return.
+Check that notifications are on for Sevgice in iPhone Settings. If you don’t open the app for three weeks, daily reminders go quiet and start again when you return.
 
 ## What’s free and what’s paid?
 
 The gesture of the day, 101 built-in gestures, the diary, reminders, widget, watch app and lock are free. The free version holds three waiting notes and three gestures of your own. A one-time payment removes those limits and adds the PDF book. No subscription, and what you’ve written is never locked.
 
-## zuritt_STUDIO
+## samimipatates_STUDIO
 
 Questions? Write to us: tostos.studio@gmail.com
 

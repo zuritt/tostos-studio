@@ -1,12 +1,12 @@
-# Emektar: Gizlilik
+# Eskidikçe: Gizlilik
 
 ## Kısaca
 
-Emektar veri toplamaz. Hesap, sunucu, reklam, takip ve analiz yoktur. Yazdıkların bize ulaşmaz.
+Eskidikçe veri toplamaz. Hesap, sunucu, reklam, takip ve analiz yoktur. Yazdıkların bize ulaşmaz.
 
 ## Yazdıkların nerede durur?
 
-Defterlerin ve fotoğrafların bu telefonda durur. iPhone'unun iCloud yedeği açıksa Emektar'ın kayıtları da o yedeğe girebilir. O yedek senin Apple hesabındadır, biz göremeyiz.
+Defterlerin ve fotoğrafların bu telefonda durur. iPhone'unun iCloud yedeği açıksa Eskidikçe'nin kayıtları da o yedeğe girebilir. O yedek senin Apple hesabındadır, biz göremeyiz.
 
 ## İzinler
 
@@ -36,6 +36,6 @@ Bir sayfayı ya da defteri silince fotoğraflarıyla birlikte telefondan silinir
 
 Bu metin değişirse yenisi burada ve sürüm notlarında yer alır.
 
-Geliştirici: zuritt_STUDIO, Türkiye. İletişim: tostos.studio@gmail.com
+Geliştirici: samimipatates_STUDIO, Türkiye. İletişim: tostos.studio@gmail.com
 
 Son güncelleme: 1 Ocak 2027.

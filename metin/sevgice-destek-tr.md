@@ -1,4 +1,4 @@
-# İncelikler: Destek
+# Sevgice: Destek
 
 ## Günün jesti nasıl seçiliyor?
 
@@ -14,7 +14,7 @@ Kartlarda “mutlu eder” dediklerin ve yaptıklarına benzeyenler daha çok ç
 
 ## Widget'ı nasıl eklerim?
 
-Ana Ekran'da boş bir yere basılı tut, Düzenle'ye, sonra Araç Takımı Ekle'ye dokun ve İncelikler'i seç. Jestin widget'ta yazması için Ayarlar'dan izin vermen gerekir.
+Ana Ekran'da boş bir yere basılı tut, Düzenle'ye, sonra Araç Takımı Ekle'ye dokun ve Sevgice'yi seç. Jestin widget'ta yazması için Ayarlar'dan izin vermen gerekir.
 
 ## Saatte neden başka bir jest var?
 
@@ -30,13 +30,13 @@ Kartın altındaki “Geri al”a dokun. Sonradan değiştirmek için Jestler se
 
 ## Bildirim gelmiyor.
 
-iPhone Ayarları'nda İncelikler için bildirimlerin açık olduğuna bak. Uygulamayı üç hafta açmazsan bildirimler kendiliğinden susar, açınca yeniden başlar.
+iPhone Ayarları'nda Sevgice için bildirimlerin açık olduğuna bak. Uygulamayı üç hafta açmazsan bildirimler kendiliğinden susar, açınca yeniden başlar.
 
 ## Ne ücretsiz, ne ücretli?
 
 Günün jesti, 101 hazır jest, defter, hatırlatmalar, widget, saat ve kilit ücretsiz. Ücretsiz sürümde aklında üç istek ve kendi üç jestin olabilir. Sınırsızı ve PDF kitap tek seferlik ödemeyle açılır. Abonelik yok, yazdıkların hiç kilitlenmez.
 
-## zuritt_STUDIO
+## samimipatates_STUDIO
 
 Sorun olursa bize yaz: tostos.studio@gmail.com
 

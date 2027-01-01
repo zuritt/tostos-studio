@@ -1,4 +1,4 @@
-# Smallove: Privacy
+# Sevgice: Privacy
 
 **In short: we collect no data from you.**
 
@@ -42,7 +42,7 @@ If you’ve chosen in iPhone Settings to share analytics with app developers, Ap
 
 “Delete everything” in Settings erases all of it. Removing the app does the same.
 
-## zuritt_STUDIO
+## samimipatates_STUDIO
 
 Questions? Write to us: tostos.studio@gmail.com
 

@@ -1,12 +1,12 @@
-# Emektar: Privacy
+# Keepworn: Privacy
 
 ## In short
 
-Emektar does not collect data. There are no accounts, servers, ads, tracking or analytics. What you write never reaches us.
+Keepworn does not collect data. There are no accounts, servers, ads, tracking or analytics. What you write never reaches us.
 
 ## Where is what you write kept?
 
-Your notebooks and photos stay on this phone. If iCloud Backup is on for your iPhone, what you keep in Emektar may be part of that backup too. The backup is in your own Apple account and we cannot see it.
+Your notebooks and photos stay on this phone. If iCloud Backup is on for your iPhone, what you keep in Keepworn may be part of that backup too. The backup is in your own Apple account and we cannot see it.
 
 ## Permissions
 
@@ -36,6 +36,6 @@ When you delete a page or a notebook, it is removed from the phone with its phot
 
 If this text changes, the new one will be here and in the release notes.
 
-Developer: zuritt_STUDIO, Türkiye. Contact: tostos.studio@gmail.com
+Developer: samimipatates_STUDIO, Türkiye. Contact: tostos.studio@gmail.com
 
 Last updated: 1 January 2027.

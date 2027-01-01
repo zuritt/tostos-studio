@@ -48,6 +48,6 @@ iPhone ayarlarında analizleri geliştiricilerle paylaşmayı açtıysanız Appl
 
 ## İletişim
 
-zuritt_STUDIO, tostos.studio@gmail.com
+samimipatates_STUDIO, tostos.studio@gmail.com
 
 Bu metin değişirse bu sayfada ve uygulamanın sürüm notlarında yazarız. Son güncelleme: 1 Ocak 2027.

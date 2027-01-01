@@ -1,4 +1,4 @@
-# zuritt_STUDIO
+# samimipatates_STUDIO
 
 Uygulamalarımızın gizlilik ve destek sayfaları.
 

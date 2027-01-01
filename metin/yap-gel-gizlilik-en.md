@@ -48,6 +48,6 @@ If you have chosen to share analytics with developers in iPhone Settings, Apple 
 
 ## Contact
 
-zuritt_STUDIO, tostos.studio@gmail.com
+samimipatates_STUDIO, tostos.studio@gmail.com
 
 If this text changes, we will say so on this page and in What’s new in the app. Last updated: 1 January 2027.
