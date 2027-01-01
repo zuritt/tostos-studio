@@ -21,23 +21,19 @@ h2{font-size:25px;margin:44px 0 10px}
 h3{font-size:20px;margin:28px 0 4px}
 p{margin:0 0 14px}
 ul{padding-left:20px}li{margin:6px 0}
-.iki{display:grid;grid-template-columns:170px 1fr;gap:22px;align-items:center}
-.iki img,.uyku{width:170px;height:auto;border-radius:16px;image-rendering:pixelated;display:block}
-.uyku{width:220px;margin:44px auto 0}
 .uygulama{margin:0 0 16px;display:grid;grid-template-columns:92px 1fr;gap:18px;background:var(--kagit);border-radius:20px;padding:20px}
 .uygulama img{width:92px;height:92px;border-radius:21px}
 .uygulama h3{margin:0}.uygulama p{margin:4px 0 10px}
 .baglanti{display:flex;flex-wrap:wrap;gap:6px 20px}
 .baglanti a,header nav a{display:inline-block;padding:8px 0}
 footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--cizgi);color:var(--yumusak);font-size:15px}
-@media(max-width:520px){.iki{grid-template-columns:1fr}}
 """, encoding="utf-8")
 
 POSTA = "tostos.studio@gmail.com"
 # Sıra, ana sayfadaki sıradır. Klasör adları mağazaya yazılan adreslerdir, yayından sonra değişmesin.
 UYGULAMA = [
- dict(ad="kedakika", tr=("kedakika", "Kedakika", "Kedimiz Pomogora'ya bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
-      en=("kedakika", "Kedakika", "Give our cat Pomogora a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
+ dict(ad="kedakika", tr=("kedakika", "Kedakika", "Masadaki beyaz kediye bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
+      en=("kedakika", "Kedakika", "Give the white cat on the desk a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
  dict(ad="eskidikce", tr=("eskidikce", "Eskidikçe: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
       en=("keepworn", "Keepworn: Object Journal", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
  dict(ad="yap-gel", tr=("yap-gel", "Yap Gel: Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
@@ -52,19 +48,19 @@ M = {
   tanim="iPhone ve Apple Watch için küçük ve sakin uygulamalar.", h1="Küçük ve sakin uygulamalar",
   biz=["samimipatates_STUDIO, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
-  kim="Pomogora kim?", kimm="Stüdyomuzun Ankara kedisi. Doğum günü 1 Ekim. Uzmanlık alanı miskinlik.", uy="Uygulamalar",
+  uy="Uygulamalar",
   durum="iPhone için hazırlanıyor.",
   ilke="İlkelerimiz", ilkeler=[("Veri toplamıyoruz.","Hesap, takip ve analiz yok."),("Suçlamıyoruz.","Yapılmayan gün de olur."),("Yazdığın senindir.","Kayıtların kilitlenmez, istediğin an dışarı alırsın."),("Abonelik yok.","Ücretli uygulamalarda tek seferlik ödeme."),("İki dil ve gece modu.","Her uygulama bunlarla başlar.")],
-  yaz="Bize yaz", g="Gizlilik", d="Destek", alt1="Pomogora", alt2="Uyuyan Pomogora", ana="Ana sayfa", yok="Bu sayfa burada değil",
+  yaz="Bize yaz", g="Gizlilik", d="Destek", ana="Ana sayfa", yok="Bu sayfa burada değil",
   dip="Bu sitede çerez, form ve ziyaretçi ölçümü yoktur. Site GitHub Pages'te durur; GitHub güvenlik için ziyaretçilerin IP adreslerini kaydedebilir."),
  "en": dict(ev="en/", oteki="", dil="Türkçe",
   tanim="Small, calm apps for iPhone and Apple Watch.", h1="Small, calm apps",
   biz=["samimipatates_STUDIO is an independent studio making small, calm apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
        "They all want the same thing: for the moments away from the phone to matter more than the minutes spent on it."],
-  kim="Who is Pomogora?", kimm="The studio’s Angora cat. His birthday is 1 October. His field of expertise is lounging.", uy="Apps",
+  uy="Apps",
   durum="Coming to iPhone.",
   ilke="What we stand by", ilkeler=[("We collect no data.","No accounts, tracking or analytics."),("We don’t do guilt.","Some days just don’t happen."),("What you write is yours.","Your records are never locked, and you can export them any time."),("No subscriptions.","Paid apps are a single payment."),("Two languages and a dark mode.","Every app starts with them.")],
-  yaz="Write to us", g="Privacy", d="Support", alt1="Pomogora", alt2="Pomogora asleep", ana="Home", yok="This page is not here",
+  yaz="Write to us", g="Privacy", d="Support", ana="Home", yok="This page is not here",
   dip="This site has no cookies, forms or visitor analytics. It is hosted on GitHub Pages; GitHub may log visitors’ IP addresses for security."),
 }
 
@@ -120,13 +116,10 @@ for dil, m in M.items():
     govde = f"<h1>{m['h1']}</h1>\n" + "\n".join(f"<p>{x}</p>" for x in m["biz"]) + f"""
 <h2>{m['uy']}</h2>
 {kartlar}
-<h2>{m['kim']}</h2>
-<div class="iki"><img src="{k}dosya/kedi.png" width="170" height="170" alt="{m['alt1']}"><p>{m['kimm']}</p></div>
 <h2>{m['ilke']}</h2>
 <ul>""" + "".join(f"<li><strong>{a}</strong> {b}</li>" for a, b in m["ilkeler"]) + f"""</ul>
 <h2>{m['yaz']}</h2>
-<p><a href="mailto:{POSTA}">{POSTA}</a></p>
-<img class="uyku" src="{k}dosya/uyuyor.png" width="220" height="220" alt="{m['alt2']}">"""
+<p><a href="mailto:{POSTA}">{POSTA}</a></p>"""
     sayfa(m["ev"], dil, "samimipatates_STUDIO", govde, m["oteki"], m["tanim"])
     for u in UYGULAMA:
         for tur in SAYFA:

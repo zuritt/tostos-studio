@@ -13,13 +13,9 @@ h2{font-size:25px;margin:44px 0 10px}
 h3{font-size:20px;margin:28px 0 4px}
 p{margin:0 0 14px}
 ul{padding-left:20px}li{margin:6px 0}
-.iki{display:grid;grid-template-columns:170px 1fr;gap:22px;align-items:center}
-.iki img,.uyku{width:170px;height:auto;border-radius:16px;image-rendering:pixelated;display:block}
-.uyku{width:220px;margin:44px auto 0}
 .uygulama{margin:0 0 16px;display:grid;grid-template-columns:92px 1fr;gap:18px;background:var(--kagit);border-radius:20px;padding:20px}
 .uygulama img{width:92px;height:92px;border-radius:21px}
 .uygulama h3{margin:0}.uygulama p{margin:4px 0 10px}
 .baglanti{display:flex;flex-wrap:wrap;gap:6px 20px}
 .baglanti a,header nav a{display:inline-block;padding:8px 0}
 footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--cizgi);color:var(--yumusak);font-size:15px}
-@media(max-width:520px){.iki{grid-template-columns:1fr}}
