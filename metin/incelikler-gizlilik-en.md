@@ -1,4 +1,4 @@
-# Little Somethings: Privacy
+# Smallove: Privacy
 
 **In short: we collect no data from you.**
 
