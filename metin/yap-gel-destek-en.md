@@ -1,4 +1,4 @@
-# Yapgel: Our Family Notebook: Support
+# Yapgel: Support
 
 Have a question? Write to us: tostos.studio@gmail.com
 

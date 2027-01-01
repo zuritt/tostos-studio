@@ -1,4 +1,4 @@
-# Emektar: Eşya Defteri: Destek
+# Emektar: Destek
 
 ## Altını nasıl çekerim?
 

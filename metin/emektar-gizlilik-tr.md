@@ -1,4 +1,4 @@
-# Emektar: Eşya Defteri: Gizlilik
+# Emektar: Gizlilik
 
 ## Kısaca
 

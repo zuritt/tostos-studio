@@ -39,7 +39,7 @@ UYGULAMA = [
  dict(ad="kedakika", tr=("kedakika", "Kedakika", "Kedimiz Pomogora'ya bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
       en=("kedakika", "Kedakika", "Give our cat Pomogora a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
  dict(ad="emektar", tr=("emektar", "Emektar: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
-      en=("emektar", "Emektar", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
+      en=("emektar", "Emektar: Object Journal", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
  dict(ad="yap-gel", tr=("yap-gel", "Yap Gel: Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
       en=("yapgel", "Yapgel: Our Family Notebook", "Others track chores. This one keeps a year of childhood. A spiral notebook you keep together with your child.")),
  dict(ad="incelikler", tr=("incelikler", "İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca bir defter."),
