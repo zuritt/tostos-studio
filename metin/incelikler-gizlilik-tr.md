@@ -1,4 +1,4 @@
-# Jest Olsun: Gizlilik
+# İncelikler: Gizlilik
 
 **Kısacası: senden hiçbir veri toplamıyoruz.**
 

@@ -42,7 +42,7 @@ UYGULAMA = [
       en=("emektar", "Emektar", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
  dict(ad="ben-yaptim", tr=("ben-yaptim", "Ben Yaptım! Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
       en=("i-did-it", "I Did It! Our Family Notebook", "Others track chores. This one keeps a year of childhood. A spiral notebook you keep together with your child.")),
- dict(ad="jest-olsun", tr=("jest-olsun", "Jest Olsun", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca bir defter."),
+ dict(ad="incelikler", tr=("incelikler", "İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca bir defter."),
       en=("little-somethings", "Little Somethings", "One small gesture a day for someone you love. No points, no streaks, just a diary.")),
 ]
 SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="destek", en="support")}
