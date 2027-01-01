@@ -46,7 +46,7 @@ SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="deste
 
 M = {
  "tr": dict(ev="", oteki="en/", dil="English",
-  tanim="iPhone ve Apple Watch için yalın ve zarif uygulamalar.", h1="Yalın ve zarif uygulamalar",
+  tanim="iPhone ve Apple Watch için yalın ve zarif uygulamalar.", h1="Yalın ve Zarif Uygulamalar",
   biz=["samimipatates_STUDIO, iPhone ve Apple Watch için yalın ve zarif uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
   uy="Uygulamalar",
@@ -55,7 +55,7 @@ M = {
   yaz="Bize yaz", g="Gizlilik", d="Destek", ana="Ana sayfa", yok="Bu sayfa burada değil",
   dip="Bu sitede çerez, form ve ziyaretçi ölçümü yoktur. Site GitHub Pages'te durur; GitHub güvenlik için ziyaretçilerin IP adreslerini kaydedebilir."),
  "en": dict(ev="en/", oteki="", dil="Türkçe",
-  tanim="Simple, elegant apps for iPhone and Apple Watch.", h1="Simple, elegant apps",
+  tanim="Simple, elegant apps for iPhone and Apple Watch.", h1="Simple, Elegant Apps",
   biz=["samimipatates_STUDIO is an independent studio making simple, elegant apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
        "They all want the same thing: for the moments away from the phone to matter more than the minutes spent on it."],
   uy="Apps",
