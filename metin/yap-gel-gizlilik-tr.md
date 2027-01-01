@@ -1,4 +1,4 @@
-# Ben Yaptım! Aile Defteri: Gizlilik Politikası
+# Yap Gel! Aile Defteri: Gizlilik Politikası
 
 **Bu uygulama hiçbir veri toplamaz.**
 
@@ -48,6 +48,6 @@ iPhone ayarlarında analizleri geliştiricilerle paylaşmayı açtıysanız Appl
 
 ## İletişim
 
-zuritt_studio, tostos.studio@gmail.com
+zuritt_STUDIO, tostos.studio@gmail.com
 
 Bu metin değişirse bu sayfada ve uygulamanın sürüm notlarında yazarız. Son güncelleme: 1 Ocak 2027.

@@ -1,8 +1,8 @@
-# Angora Desk: Privacy
+# Pomogora: Privacy
 
 ## In short
 
-Angora Desk collects no data. There are no accounts, no ads, no tracking and no analytics. The app has no server either, so what you write never reaches us.
+Pomogora collects no data. There are no accounts, no ads, no tracking and no analytics. The app has no server either, so what you write never reaches us.
 
 ## Where your things are kept
 

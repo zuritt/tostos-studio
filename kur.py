@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""zuritt_studio sitesini kurar. Gizlilik ve destek sayfaları metin/ klasöründeki yazılardan gelir.
+"""zuritt_STUDIO sitesini kurar. Gizlilik ve destek sayfaları metin/ klasöründeki yazılardan gelir.
 Bir yazıyı değiştirince çalıştır: python3 kur.py"""
 import html, pathlib, re
 
@@ -36,11 +36,11 @@ footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid
 POSTA = "tostos.studio@gmail.com"
 # Sıra, ana sayfadaki sıradır. Klasör adları mağazaya yazılan adreslerdir, yayından sonra değişmesin.
 UYGULAMA = [
- dict(ad="angora-desk", tr=("angora-desk", "Angora Desk", "Tostos'a bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
-      en=("angora-desk", "Angora Desk", "Give Tostos a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
+ dict(ad="pomogora", tr=("pomogora", "Pomogora", "Tostos'a bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
+      en=("pomogora", "Pomogora", "Give Tostos a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
  dict(ad="emektar", tr=("emektar", "Emektar: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
       en=("emektar", "Emektar", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
- dict(ad="ben-yaptim", tr=("ben-yaptim", "Ben Yaptım! Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
+ dict(ad="yap-gel", tr=("yap-gel", "Yap Gel! Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
       en=("i-did-it", "I Did It! Our Family Notebook", "Others track chores. This one keeps a year of childhood. A spiral notebook you keep together with your child.")),
  dict(ad="incelikler", tr=("incelikler", "İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca bir defter."),
       en=("little-somethings", "Little Somethings", "One small gesture a day for someone you love. No points, no streaks, just a diary.")),
@@ -50,7 +50,7 @@ SAYFA = {"gizlilik": dict(tr="gizlilik", en="privacy"), "destek": dict(tr="deste
 M = {
  "tr": dict(ev="", oteki="en/", dil="English",
   tanim="iPhone ve Apple Watch için küçük ve sakin uygulamalar.", h1="Küçük ve sakin uygulamalar",
-  biz=["zuritt_studio, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
+  biz=["zuritt_STUDIO, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
   kim="Tostos kim?", kimm="Stüdyomuzun Ankara kedisi. Doğum günü 1 Ekim. Uzmanlık alanı miskinlik.", uy="Uygulamalar",
   durum="iPhone için hazırlanıyor.",
@@ -59,7 +59,7 @@ M = {
   dip="Bu sitede çerez, form ve ziyaretçi ölçümü yoktur. Site GitHub Pages'te durur; GitHub güvenlik için ziyaretçilerin IP adreslerini kaydedebilir."),
  "en": dict(ev="en/", oteki="", dil="Türkçe",
   tanim="Small, calm apps for iPhone and Apple Watch.", h1="Small, calm apps",
-  biz=["zuritt_studio is an independent studio making small, calm apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
+  biz=["zuritt_STUDIO is an independent studio making small, calm apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
        "They all want the same thing: for the moments away from the phone to matter more than the minutes spent on it."],
   kim="Who is Tostos?", kimm="The studio’s Angora cat. His birthday is 1 October. His field of expertise is lounging.", uy="Apps",
   durum="Coming to iPhone.",
@@ -86,14 +86,14 @@ def sayfa(yol, dil, baslik, govde, oteki, tanim, on=None):
 </head>
 <body>
 <header>
-<a href="{b(m['ev'])}"><picture><source srcset="{k}dosya/logo-koyu.png" media="(prefers-color-scheme: dark)"><img src="{k}dosya/logo-acik.png" width="792" height="264" alt="zuritt_studio"></picture></a>
+<a href="{b(m['ev'])}"><picture><source srcset="{k}dosya/logo-koyu.png" media="(prefers-color-scheme: dark)"><img src="{k}dosya/logo-acik.png" width="792" height="264" alt="zuritt_STUDIO"></picture></a>
 <nav><a href="{b(oteki)}" lang="{'en' if dil == 'tr' else 'tr'}">{m['dil']}</a></nav>
 </header>
 <main>
 {govde}
 </main>
 <footer>
-<p>zuritt_studio · <a href="mailto:{POSTA}">{POSTA}</a></p>
+<p>zuritt_STUDIO · <a href="mailto:{POSTA}">{POSTA}</a></p>
 <p>{m['dip']}</p>
 </footer>
 </body>
@@ -127,11 +127,11 @@ for dil, m in M.items():
 <h2>{m['yaz']}</h2>
 <p><a href="mailto:{POSTA}">{POSTA}</a></p>
 <img class="uyku" src="{k}dosya/uyuyor.png" width="220" height="220" alt="{m['alt2']}">"""
-    sayfa(m["ev"], dil, "zuritt_studio", govde, m["oteki"], m["tanim"])
+    sayfa(m["ev"], dil, "zuritt_STUDIO", govde, m["oteki"], m["tanim"])
     for u in UYGULAMA:
         for tur in SAYFA:
             ad = f"{u[dil][1]}: {m['g' if tur == 'gizlilik' else 'd']}"
             sayfa(adres(u, dil, tur), dil, ad, md((kok / f"metin/{u['ad']}-{tur}-{dil}.md").read_text(encoding="utf-8")), adres(u, oteki, tur), ad)
 t = M["tr"]
-sayfa("404.html", "tr", "zuritt_studio", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/tostos-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/tostos-studio/")
+sayfa("404.html", "tr", "zuritt_STUDIO", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/tostos-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/tostos-studio/")
 print("kuruldu")

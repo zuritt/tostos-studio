@@ -1,8 +1,8 @@
-# Angora Desk: Gizlilik
+# Pomogora: Gizlilik
 
 ## Kısaca
 
-Angora Desk veri toplamaz. Hesap, reklam, takip ve analiz yoktur. Uygulamanın bir sunucusu da yoktur, yazdıkların bize gelmez.
+Pomogora veri toplamaz. Hesap, reklam, takip ve analiz yoktur. Uygulamanın bir sunucusu da yoktur, yazdıkların bize gelmez.
 
 ## Kayıtların nerede durur?
 

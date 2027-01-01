@@ -1,4 +1,4 @@
-# zuritt_studio
+# zuritt_STUDIO
 
 Uygulamalarımızın gizlilik ve destek sayfaları.
 

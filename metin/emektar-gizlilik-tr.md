@@ -36,6 +36,6 @@ Bir sayfayı ya da defteri silince fotoğraflarıyla birlikte telefondan silinir
 
 Bu metin değişirse yenisi burada ve sürüm notlarında yer alır.
 
-Geliştirici: zuritt_studio, Türkiye. İletişim: tostos.studio@gmail.com
+Geliştirici: zuritt_STUDIO, Türkiye. İletişim: tostos.studio@gmail.com
 
 Son güncelleme: 1 Ocak 2027.

@@ -1,4 +1,4 @@
-# Angora Desk: Destek
+# Pomogora: Destek
 
 Cevabını burada bulamazsan bize yaz: tostos.studio@gmail.com
 
@@ -28,4 +28,4 @@ Saatte yalnızca bugünün kaplarındaki işler görünür. iPhone’da bir işi
 
 ## Bildirim gelmiyor.
 
-iPhone’un Ayarlar uygulamasında Angora Desk için Bildirimler’in açık olduğuna bak.
+iPhone’un Ayarlar uygulamasında Pomogora için Bildirimler’in açık olduğuna bak.

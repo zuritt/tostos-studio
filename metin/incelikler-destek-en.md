@@ -36,7 +36,7 @@ Check that notifications are on for Little Somethings in iPhone Settings. If you
 
 The gesture of the day, 101 built-in gestures, the diary, reminders, widget, watch app and lock are free. The free version holds three waiting notes and three gestures of your own. A one-time payment removes those limits and adds the PDF book. No subscription, and what you’ve written is never locked.
 
-## zuritt_studio
+## zuritt_STUDIO
 
 Questions? Write to us: tostos.studio@gmail.com
 
