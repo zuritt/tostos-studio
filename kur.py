@@ -36,8 +36,8 @@ footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid
 POSTA = "tostos.studio@gmail.com"
 # Sıra, ana sayfadaki sıradır. Klasör adları mağazaya yazılan adreslerdir, yayından sonra değişmesin.
 UYGULAMA = [
- dict(ad="pomogora", tr=("pomogora", "Pomogora", "Tostos'a bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
-      en=("pomogora", "Pomogora", "Give Tostos a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
+ dict(ad="pomogora", tr=("pomogora", "Pomogora", "Pomogora'ya bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
+      en=("pomogora", "Pomogora", "Give Pomogora a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
  dict(ad="emektar", tr=("emektar", "Emektar: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
       en=("emektar", "Emektar", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
  dict(ad="yap-gel", tr=("yap-gel", "Yap Gel! Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
@@ -52,19 +52,19 @@ M = {
   tanim="iPhone ve Apple Watch için küçük ve sakin uygulamalar.", h1="Küçük ve sakin uygulamalar",
   biz=["zuritt_STUDIO, iPhone ve Apple Watch için küçük ve sakin uygulamalar ile hikâyeli oyunlar yapan bağımsız bir stüdyodur. Uygulamalar Türkiye'de, gündelik hayattan çıkar; kodları yapay zekâ desteğiyle yazılır.",
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
-  kim="Tostos kim?", kimm="Stüdyomuzun Ankara kedisi. Doğum günü 1 Ekim. Uzmanlık alanı miskinlik.", uy="Uygulamalar",
+  kim="Pomogora kim?", kimm="Stüdyomuzun Ankara kedisi. Doğum günü 1 Ekim. Uzmanlık alanı miskinlik.", uy="Uygulamalar",
   durum="iPhone için hazırlanıyor.",
   ilke="İlkelerimiz", ilkeler=[("Veri toplamıyoruz.","Hesap, takip ve analiz yok."),("Suçlamıyoruz.","Yapılmayan gün de olur."),("Yazdığın senindir.","Kayıtların kilitlenmez, istediğin an dışarı alırsın."),("Abonelik yok.","Ücretli uygulamalarda tek seferlik ödeme."),("İki dil ve gece modu.","Her uygulama bunlarla başlar.")],
-  yaz="Bize yaz", g="Gizlilik", d="Destek", alt1="Tostos", alt2="Uyuyan Tostos", ana="Ana sayfa", yok="Bu sayfa burada değil",
+  yaz="Bize yaz", g="Gizlilik", d="Destek", alt1="Pomogora", alt2="Uyuyan Pomogora", ana="Ana sayfa", yok="Bu sayfa burada değil",
   dip="Bu sitede çerez, form ve ziyaretçi ölçümü yoktur. Site GitHub Pages'te durur; GitHub güvenlik için ziyaretçilerin IP adreslerini kaydedebilir."),
  "en": dict(ev="en/", oteki="", dil="Türkçe",
   tanim="Small, calm apps for iPhone and Apple Watch.", h1="Small, calm apps",
   biz=["zuritt_STUDIO is an independent studio making small, calm apps and story games for iPhone and Apple Watch. The apps are made in Türkiye and come from everyday life; their code is written with the help of AI.",
        "They all want the same thing: for the moments away from the phone to matter more than the minutes spent on it."],
-  kim="Who is Tostos?", kimm="The studio’s Angora cat. His birthday is 1 October. His field of expertise is lounging.", uy="Apps",
+  kim="Who is Pomogora?", kimm="The studio’s Angora cat. His birthday is 1 October. His field of expertise is lounging.", uy="Apps",
   durum="Coming to iPhone.",
   ilke="What we stand by", ilkeler=[("We collect no data.","No accounts, tracking or analytics."),("We don’t do guilt.","Some days just don’t happen."),("What you write is yours.","Your records are never locked, and you can export them any time."),("No subscriptions.","Paid apps are a single payment."),("Two languages and a dark mode.","Every app starts with them.")],
-  yaz="Write to us", g="Privacy", d="Support", alt1="Tostos", alt2="Tostos asleep", ana="Home", yok="This page is not here",
+  yaz="Write to us", g="Privacy", d="Support", alt1="Pomogora", alt2="Pomogora asleep", ana="Home", yok="This page is not here",
   dip="This site has no cookies, forms or visitor analytics. It is hosted on GitHub Pages; GitHub may log visitors’ IP addresses for security."),
 }
 
@@ -81,7 +81,7 @@ def sayfa(yol, dil, baslik, govde, oteki, tanim, on=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(baslik)}</title>
 <meta name="description" content="{html.escape(tanim)}">
-<link rel="icon" href="{k}dosya/tostos.png">
+<link rel="icon" href="{k}dosya/kedi.png">
 <link rel="stylesheet" href="{k}dosya/stil.css">
 </head>
 <body>
@@ -121,7 +121,7 @@ for dil, m in M.items():
 <h2>{m['uy']}</h2>
 {kartlar}
 <h2>{m['kim']}</h2>
-<div class="iki"><img src="{k}dosya/tostos.png" width="170" height="170" alt="{m['alt1']}"><p>{m['kimm']}</p></div>
+<div class="iki"><img src="{k}dosya/kedi.png" width="170" height="170" alt="{m['alt1']}"><p>{m['kimm']}</p></div>
 <h2>{m['ilke']}</h2>
 <ul>""" + "".join(f"<li><strong>{a}</strong> {b}</li>" for a, b in m["ilkeler"]) + f"""</ul>
 <h2>{m['yaz']}</h2>
