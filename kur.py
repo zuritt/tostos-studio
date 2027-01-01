@@ -26,6 +26,7 @@ ul{padding-left:20px}li{margin:6px 0}
 .uygulama h3{margin:0}.uygulama p{margin:4px 0 10px}
 .baglanti{display:flex;flex-wrap:wrap;gap:6px 20px}
 .baglanti a,header nav a{display:inline-block;padding:8px 0}
+.yatay{display:block;width:100%;height:auto;margin-top:26px;border-radius:20px;image-rendering:pixelated}
 footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--cizgi);color:var(--yumusak);font-size:15px}
 """, encoding="utf-8")
 
@@ -77,7 +78,7 @@ def sayfa(yol, dil, baslik, govde, oteki, tanim, on=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(baslik)}</title>
 <meta name="description" content="{html.escape(tanim)}">
-<link rel="icon" href="{k}dosya/kedi.png">
+<link rel="icon" href="{k}dosya/patates.png">
 <link rel="stylesheet" href="{k}dosya/stil.css">
 </head>
 <body>
@@ -91,6 +92,7 @@ def sayfa(yol, dil, baslik, govde, oteki, tanim, on=None):
 <footer>
 <p>samimipatates_STUDIO · <a href="mailto:{POSTA}">{POSTA}</a></p>
 <p>{m['dip']}</p>
+<picture><source srcset="{k}dosya/yatay-koyu.png" media="(prefers-color-scheme: dark)"><img class="yatay" src="{k}dosya/yatay-acik.png" width="1440" height="360" alt="" loading="lazy"></picture>
 </footer>
 </body>
 </html>
