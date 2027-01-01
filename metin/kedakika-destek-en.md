@@ -1,4 +1,4 @@
-# Pomogora: Support
+# Kedakika: Support
 
 If your answer is not here, write to us: tostos.studio@gmail.com
 
@@ -28,4 +28,4 @@ The watch shows only the tasks in today’s bowls. Put a task in a bowl on the i
 
 ## I get no notifications.
 
-Check in the iPhone’s Settings app that Notifications are on for Pomogora.
+Check in the iPhone’s Settings app that Notifications are on for Kedakika.

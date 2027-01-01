@@ -1,8 +1,8 @@
-# Pomogora: Gizlilik
+# Kedakika: Gizlilik
 
 ## Kısaca
 
-Pomogora veri toplamaz. Hesap, reklam, takip ve analiz yoktur. Uygulamanın bir sunucusu da yoktur, yazdıkların bize gelmez.
+Kedakika veri toplamaz. Hesap, reklam, takip ve analiz yoktur. Uygulamanın bir sunucusu da yoktur, yazdıkların bize gelmez.
 
 ## Kayıtların nerede durur?
 

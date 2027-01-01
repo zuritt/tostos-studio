@@ -1,8 +1,8 @@
-# Pomogora: Privacy
+# Kedakika: Privacy
 
 ## In short
 
-Pomogora collects no data. There are no accounts, no ads, no tracking and no analytics. The app has no server either, so what you write never reaches us.
+Kedakika collects no data. There are no accounts, no ads, no tracking and no analytics. The app has no server either, so what you write never reaches us.
 
 ## Where your things are kept
 

@@ -36,8 +36,8 @@ footer{margin-top:54px;padding-top:18px;padding-bottom:40px;border-top:1px solid
 POSTA = "tostos.studio@gmail.com"
 # Sıra, ana sayfadaki sıradır. Klasör adları mağazaya yazılan adreslerdir, yayından sonra değişmesin.
 UYGULAMA = [
- dict(ad="pomogora", tr=("pomogora", "Pomogora", "Pomogora'ya bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
-      en=("pomogora", "Pomogora", "Give Pomogora a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
+ dict(ad="kedakika", tr=("kedakika", "Kedakika", "Kedimiz Pomogora'ya bir iş ver, süreyi karnında tutsun, bitince kâğıdı masadan itsin. Odak sayacı, işler ve notlar."),
+      en=("kedakika", "Kedakika", "Give our cat Pomogora a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
  dict(ad="emektar", tr=("emektar", "Emektar: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
       en=("emektar", "Emektar", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
  dict(ad="yap-gel", tr=("yap-gel", "Yap Gel! Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
