@@ -1,4 +1,4 @@
-# Yap Gel! Aile Defteri: Gizlilik Politikası
+# Yap Gel: Gizlilik Politikası
 
 **Bu uygulama hiçbir veri toplamaz.**
 

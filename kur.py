@@ -40,7 +40,7 @@ UYGULAMA = [
       en=("kedakika", "Kedakika", "Give our cat Pomogora a task: he keeps the time on his belly and pushes the paper off the desk when it is done. A focus timer, tasks and notes.")),
  dict(ad="emektar", tr=("emektar", "Emektar: Eşya Defteri", "Yıllardır yanında olan eşyaların defteri. Anıları, izleri ve onarımları yaz, çatlaklara altın çek."),
       en=("emektar", "Emektar", "A notebook for the things that have been with you for years. Keep their memories, marks and repairs, and draw gold over the cracks.")),
- dict(ad="yap-gel", tr=("yap-gel", "Yap Gel! Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
+ dict(ad="yap-gel", tr=("yap-gel", "Yap Gel: Aile Defteri", "Diğerleri görevleri takip eder. Bu, çocukluğundan bir yıl saklar. Çocuğunuzla birlikte tuttuğunuz telli bir defter."),
       en=("yapgel", "Yapgel: Our Family Notebook", "Others track chores. This one keeps a year of childhood. A spiral notebook you keep together with your child.")),
  dict(ad="incelikler", tr=("incelikler", "İncelikler", "Sevdiğine her gün küçük bir jest. Puan yok, seri yok, yalnızca bir defter."),
       en=("smallove", "Smallove", "One small gesture a day for someone you love. No points, no streaks, just a diary.")),
@@ -130,7 +130,7 @@ for dil, m in M.items():
     sayfa(m["ev"], dil, "zuritt_STUDIO", govde, m["oteki"], m["tanim"])
     for u in UYGULAMA:
         for tur in SAYFA:
-            ad = f"{u[dil][1]}: {m['g' if tur == 'gizlilik' else 'd']}"
+            ad = f"{u[dil][1].split(': ')[0]}: {m['g' if tur == 'gizlilik' else 'd']}"
             sayfa(adres(u, dil, tur), dil, ad, md((kok / f"metin/{u['ad']}-{tur}-{dil}.md").read_text(encoding="utf-8")), adres(u, oteki, tur), ad)
 t = M["tr"]
 sayfa("404.html", "tr", "zuritt_STUDIO", f"<h1>{t['yok']}</h1><p>{M['en']['yok']}.</p><p><a href='/zuritt-studio/'>{t['ana']} / {M['en']['ana']}</a></p>", "en/", t["tanim"], on="/zuritt-studio/")

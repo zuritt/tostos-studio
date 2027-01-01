@@ -1,4 +1,4 @@
-# Yap Gel! Aile Defteri: Destek
+# Yap Gel: Destek
 
 Sorunuz mu var? Bize yazın: tostos.studio@gmail.com
 
