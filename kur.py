@@ -61,7 +61,7 @@ M = {
   uy="Apps",
   durum="Coming to iPhone.",
   ilke="What we stand by", ilkeler=[("We collect no data.","No accounts, tracking or analytics."),("We don’t do guilt.","The apps should serve you, not the other way round."),("What you write is yours.","Read it and export whatever you like, even if you never pay."),("No subscriptions.","Just a one-time payment, if you want it."),("Automatic dark mode:","A treat for your eyes.")],
-  yaz="For questions and more:", g="Privacy", d="Support", ana="Home", yok="This page is not here",
+  yaz="For your questions and more:", g="Privacy", d="Support", ana="Home", yok="This page is not here",
   dip="This site has no cookies, forms or visitor analytics. It is hosted on GitHub Pages; GitHub may log visitors’ IP addresses for security."),
 }
 
