@@ -51,7 +51,7 @@ M = {
        "Hepsi aynı şeyi ister: telefona bakılan süre değil, telefonun dışında yaşanan an değerli olsun."],
   uy="Uygulamalar",
   durum="iPhone için hazırlanıyor.",
-  ilke="İlkelerimiz", ilkeler=[("Veri toplamıyoruz.","Hesap, takip ve analiz yok."),("Suçlamıyoruz.","Yapılmayan gün de olur."),("Yazdığın senindir.","Kayıtların kilitlenmez, istediğin an dışarı alırsın."),("Abonelik yok.","Ücretli uygulamalarda tek seferlik ödeme."),("İki dil ve gece modu.","Her uygulama bunlarla başlar.")],
+  ilke="İlkelerimiz", ilkeler=[("Veri toplamıyoruz.","Hesap, takip ve analiz yok."),("Suçlamıyoruz.","Uygulamalar size hizmet etsin, siz onlara değil."),("Yazdığın senindir.","Ödeme yapmasanız da yazdıklarınıza ulaşın, dilediğinizi yedekleyin."),("Abonelik yok.","Dilerseniz tek seferlik ödeme var."),("Otomatik gece modu:","Gözleriniz bayram etsin.")],
   yaz="Bize yaz", g="Gizlilik", d="Destek", ana="Ana sayfa", yok="Bu sayfa burada değil",
   dip="Bu sitede çerez, form ve ziyaretçi ölçümü yoktur. Site GitHub Pages'te durur; GitHub güvenlik için ziyaretçilerin IP adreslerini kaydedebilir."),
  "en": dict(ev="en/", oteki="", dil="Türkçe",
@@ -60,7 +60,7 @@ M = {
        "They all want the same thing: for the moments away from the phone to matter more than the minutes spent on it."],
   uy="Apps",
   durum="Coming to iPhone.",
-  ilke="What we stand by", ilkeler=[("We collect no data.","No accounts, tracking or analytics."),("We don’t do guilt.","Some days just don’t happen."),("What you write is yours.","Your records are never locked, and you can export them any time."),("No subscriptions.","Paid apps are a single payment."),("Two languages and a dark mode.","Every app starts with them.")],
+  ilke="What we stand by", ilkeler=[("We collect no data.","No accounts, tracking or analytics."),("We don’t do guilt.","The apps should serve you, not the other way round."),("What you write is yours.","Read it and back up whatever you like, even if you never pay."),("No subscriptions.","Just a one-time payment, if you want it."),("Automatic dark mode:","A treat for your eyes.")],
   yaz="Write to us", g="Privacy", d="Support", ana="Home", yok="This page is not here",
   dip="This site has no cookies, forms or visitor analytics. It is hosted on GitHub Pages; GitHub may log visitors’ IP addresses for security."),
 }
